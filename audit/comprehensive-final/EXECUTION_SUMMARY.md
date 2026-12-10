@@ -9,7 +9,7 @@ Date: 2026-11-21 · Branch: fix/android-rc13-capacitor · HEAD: 360aa04 + this c
 1. Root cause of "RC1.2 app would not open" PROVEN: file:// origin blocks ES modules in Android WebView → JS never ran → blank screen. Evidence: dexdump (20-line WebView wrapper MainActivity), aapt2 badging, apksigner, extracted index.html with `<script type="module">`.
 2. Capacitor packaging added (android/ project, appId com.mathmvp.riaziyarsix, webDir dist) — WebViewAssetLoader https-scheme origin fixes the root cause by design.
 3. RC1.3 APK built: versionCode 13 > 12, versionName 1.0.0-RC1.3, minSdk 24, targetSdk 36, debug-signed. SHA-256 0e6bc99a6a399bb139560a30387ef2c7ee100c70953cd7c166be5bbda5ca7be8.
-4. Forensic documentation: POST_MERGE_FORENSIC_REPORT.md, RC1.2_ANDROID_ROOT_CAUSE_REPORT.md, ANDROID_RC1.3_VERIFICATION_REPORT.md, REMAINING_WORK_REGISTER.md (with resolution entries).
+4. Forensic documentation: docs/reports/ (POST_MERGE_FORENSIC_REPORT.md, RC1.2_ANDROID_ROOT_CAUSE_REPORT.md, ANDROID_RC1.3_VERIFICATION_REPORT.md, REMAINING_WORK_REGISTER.md) (with resolution entries).
 5. Evidence committed: audit/rc1.3/ (APK + badging + certs + inventory).
 No web product code changed in this branch (web app identical to main).
 
@@ -38,4 +38,4 @@ NOT RUN functionally — no /dev/kvm, no device. Static verification only (badgi
 - P0: sideload APK on device; release keystore + assembleRelease before distribution.
 - P1: publish release v1.0.0 (currently draft, empty assets) after release-signing.
 - P2: vitest pool optimization, bundle size watch, desktop packaging decision.
-Full register: REMAINING_WORK_REGISTER.md.
+Full register: docs/reports/REMAINING_WORK_REGISTER.md.
