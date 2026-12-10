@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/aresmaeily2/RYAZI-YAR-SIX/actions/workflows/ci.yml/badge.svg)](https://github.com/aresmaeily2/RYAZI-YAR-SIX/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-497%20passing-brightgreen)](#testing)
+[![Tests](https://img.shields.io/badge/tests-551%20passing-brightgreen)](#testing)
 
 **[English](README.md) | [فارسی](README.fa.md)**
 
